@@ -1,0 +1,5 @@
+{
+  "name": "AutoCAD Agent Orchestrator",
+  "description": "A technical platform to task AI agents with generating and completing complex AutoCAD schematics and engineering workflows.",
+  "requestFramePermissions": []
+}
